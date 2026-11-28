@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1085 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(MASTER SERVICES AGREEMENT \(MSA-2026-041\)) Tj
+T* (This Master Services Agreement \("Agreement"\) is entered into effective March 1, 2026 \("Effective Date"\) by and between Apex FinTech Solutions Inc. \("Provider"\) and Meridian Capital Partners LLC \("Customer"\).) Tj
+T* () Tj
+T* (Section 1. Term & Scope) Tj
+T* (Initial term is 24 months ending February 28, 2028. Provider grants Customer access to the Apex Document Intelligence Suite for up to 150 enterprise seats.) Tj
+T* () Tj
+T* (Section 4.1 Payment Schedule & Late Fees) Tj
+T* (Total 24-month contract value is $480,000 \($240,000 per year\). Invoices are due Net 30 days; overdue balances accrue 1.5% interest per month.) Tj
+T* () Tj
+T* (### Extracted Tables:) Tj
+T* (| Payment Milestone | Due Trigger | Amount \(USD\) |) Tj
+T* (| --- | --- | --- |) Tj
+T* (| Milestone 1 - Platform Setup | Agreement Execution \(March 1, 2026\) | $120,000 |) Tj
+T* (| Milestone 2 - Production Go-Live | Written UAT Acceptance | $120,000 |) Tj
+T* (| Year 2 Annual Subscription | March 1, 2027 | $240,000 |) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 992 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(Section 6.2 Service Level Agreement \(SLA\)) Tj
+T* (Provider guarantees 99.95% monthly platform availability. If monthly uptime falls below 99.5%, Customer receives a 10% service credit applied to the next annual invoice.) Tj
+T* () Tj
+T* (Section 8.1 Limitation of Liability) Tj
+T* (Except for intellectual property indemnification and confidentiality breaches, each party's aggregate liability is capped at total fees paid by Customer during the preceding twelve \(12\) months \($240,000 maximum\).) Tj
+T* () Tj
+T* (Section 9.3 Termination & Governing Law) Tj
+T* (Either party may terminate for material breach if uncured within 30 days of written notice. Non-renewal requires 60 days prior written notice before February 28, 2028. Governed by the laws of the State of Delaware.) Tj
+T* () Tj
+T* (Signatures:) Tj
+T* (Provider: /s/ Elena Vance, VP Legal, Apex FinTech Solutions Inc.) Tj
+T* (Customer: /s/ Marcus Sterling, COO, Meridian Capital Partners LLC) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000001454 00000 n 
+0000001580 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2623
+%%EOF

@@ -1,37 +1,29 @@
-# Python Caches
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.env
+backend/.env
 .venv/
 venv/
 ENV/
 
-# Environment Variables & Secrets
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Databases & Uploads
-chroma_db/
-vector_db.json
-backend/vector_db.json
-backend/uploads/
+# Runtime Uploads & Local Databases
 uploads/
+backend/uploads/
+backend/vector_db.json
+chroma_db/
+*.log
 
-# Node / Frontend Build
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Node
 node_modules/
 dist/
-dist-ssr/
-*.local
-
-# Editor Configs
-.vscode/
-.idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+.npm

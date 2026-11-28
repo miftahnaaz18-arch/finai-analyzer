@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1031 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(FINSHIELD CORP - INFORMATION SECURITY & DATA GOVERNANCE POLICY \(POL-SEC-003\)) Tj
+T* (Effective Date: January 1, 2026 | Policy Owner: Priya Nair, Chief Information Security Officer \(CISO\)) Tj
+T* () Tj
+T* (Clause 3.1 Encryption Standards) Tj
+T* (All customer financial documents, backups, and databases must be encrypted at rest using AES-256 and in transit using TLS 1.3.) Tj
+T* () Tj
+T* (Clause 4.2 Identity, MFA & Access Control) Tj
+T* (All production access requires phishing-resistant hardware MFA, minimum 14-character passphrases, and an automatic 15-minute idle session timeout. Privileged permissions are audited every 90 days.) Tj
+T* () Tj
+T* (### Extracted Tables:) Tj
+T* (| Control Domain | Mandatory Standard | Verification Cadence |) Tj
+T* (| --- | --- | --- |) Tj
+T* (| Encryption at Rest / Transit | AES-256 / TLS 1.3 | Continuous |) Tj
+T* (| Access Review | Least Privilege + Hardware MFA | Every 90 Days |) Tj
+T* (| External Compliance | SOC 2 Type II & ISO 27001 | Annual |) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 669 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(Clause 5.4 Incident Response & Breach Notification) Tj
+T* (The Security Incident Response Team \(SIRT\) must triage critical alerts within 1 hour. Confirmed personal or financial data breaches must be reported to regulators and affected enterprise customers within 72 hours of discovery.) Tj
+T* () Tj
+T* (Clause 6.1 Data Retention & Vendor Penalties) Tj
+T* (Financial compliance audit logs must be retained for 7 years. Temporary uploaded PDF/DOCX processing files must be purged immediately after indexing \(maximum 24 hours\). Third-party processors violating confidentiality face contractual penalties up to $50,000 per incident.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000001400 00000 n 
+0000001526 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2246
+%%EOF
