@@ -72,8 +72,3 @@ Open **`http://localhost:5173`** in your browser to start using the terminal!
 
 ---
 
-## 🧪 Interview Highlights (For Technical Recruiters)
-*   *Why did you build a custom TF-IDF database?* 
-    Financial statements contain crucial numbers (like specific dates or line items) that semantic embeddings can miss or dilute. TF-IDF provides exact keyword matching, running 100% locally in under 0.5ms with zero cost, zero API keys, and zero cloud latency.
-*   *How did you achieve Python 3.14 compatibility?* 
-    The official Google AI SDK relies on `protobuf` C-extensions, which crash on Python 3.14's tp_new lifecycle. I bypassed the SDK entirely and implemented all LLM generation and batch embedding requests using direct standard HTTP requests via the Python `requests` library.
